@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Trello Export to Excel &amp; CSV</title>
+    <meta
+      name="description"
+      content="Convert Trello's free JSON board export into Excel or CSV. Checklists, labels, dates, comments. 100% local, no Trello login."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="hero">
+        <p class="eyebrow">Chrome extension · 100% local · no Trello login</p>
+        <h1>Trello Export to Excel &amp; CSV</h1>
+        <p class="lede">
+          Turn the <code>.json</code> file Trello already lets Free users export into a clean spreadsheet.
+          Lists, labels, members, due dates, checklists, comments, attachments, and custom fields stay
+          readable, and nothing from your board is uploaded anywhere.
+        </p>
+        <div class="nav">
+          <a class="btn" href="https://chromewebstore.google.com/search/Trello%20Export%20to%20Excel%20%26%20CSV">Find it on the Chrome Web Store</a>
+          <a class="btn secondary" href="./privacy.html">Privacy policy</a>
+        </div>
+        <p class="lede">Not affiliated with Atlassian, Trello, or Microsoft.</p>
+      </header>
+
+      <section class="card faq">
+        <h2>How it works in 3 steps</h2>
+        <ol class="steps">
+          <li><strong>Export JSON from Trello.</strong> Open your board, click the menu (⋯), then <strong>Print, export, and share</strong>, then <strong>Export as JSON</strong>. This export is available on Trello Free.</li>
+          <li><strong>Drop the file in.</strong> Open the extension workspace and drag the <code>.json</code> file onto it, or load the built-in sample board.</li>
+          <li><strong>Filter and export.</strong> Filter by list, label, member, keyword, or due status, then export CSV (Free) or a multi-sheet Excel <code>.xlsx</code> workbook (Pro).</li>
+        </ol>
+      </section>
+
+      <div class="layout">
+        <section class="card">
+          <h2>What you get</h2>
+          <ul>
+            <li><strong>Readable card rows</strong> with list name, title, description, labels, members, due date, and due status.</li>
+            <li><strong>Checklists</strong> with completed/total counts, percent complete, and one Excel row per checklist item.</li>
+            <li><strong>Comments, attachments, and custom fields</strong> resolved from the JSON instead of raw IDs.</li>
+            <li><strong>Board Summary</strong> with cards per list, cards per label, overdue/completed/upcoming counts, and overall checklist completion.</li>
+            <li><strong>Excel-ready dates</strong> in <code>YYYY-MM-DD</code> form. CSV uses UTF-8 with BOM so Excel keeps accented names intact.</li>
+            <li><strong>Filters</strong> for lists, labels, members, keyword search, due status, and archived cards or lists.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>Free vs. Pro</h2>
+          <table>
+            <thead><tr><th>Feature</th><th>Free</th><th>Pro</th></tr></thead>
+            <tbody>
+              <tr><td>Single Trello board <code>.json</code></td><td>Yes</td><td>Yes</td></tr>
+              <tr><td>Cards exported</td><td>Up to 50</td><td>Unlimited</td></tr>
+              <tr><td>CSV export</td><td>Yes</td><td>Yes</td></tr>
+              <tr><td>On-screen Board Summary</td><td>Yes</td><td>Yes</td></tr>
+              <tr><td>Multi-sheet Excel <code>.xlsx</code> workbook</td><td>—</td><td>Yes</td></tr>
+              <tr><td>Comments, attachments, and custom fields columns</td><td>—</td><td>Yes</td></tr>
+              <tr><td>Archived-card filter</td><td>—</td><td>Yes</td></tr>
+              <tr><td>Saved column presets</td><td>—</td><td>Yes</td></tr>
+            </tbody>
+          </table>
+          <p>Pro is $4.99/month or $39/year, with a 14-day free trial. Payments are handled by ExtensionPay and Stripe.</p>
+        </section>
+      </div>
+
+      <section class="faq">
+        <h2>Privacy in short</h2>
+        <p>
+          Your Trello JSON file is read and converted inside your browser. The extension never asks you to
+          sign in to Trello and does not request Trello API access. Its only permission is
+          <code>storage</code>, used to remember presets and license status on your device. See the
+          <a href="./privacy.html">privacy policy</a> for details.
+        </p>
+        <h2>Support</h2>
+        <p>Questions or problems? Email <a href="mailto:patrick.oak@gmail.com">patrick.oak@gmail.com</a>.</p>
+      </section>
+
+      <footer>
+        Trello Export to Excel &amp; CSV. Not affiliated with Atlassian, Trello, or Microsoft.
+        Trello is a trademark of Atlassian. Excel is a trademark of Microsoft Corporation.
+      </footer>
+    </div>
+  </body>
+</html>
